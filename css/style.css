@@ -374,6 +374,11 @@ input, select, textarea {
   );
 }
 
+/* The desktop reel already has its landscape crop baked in. */
+@media (min-width: 881px) and (orientation: landscape) {
+  .hero__video { transform: none; }
+}
+
 .hero__inner { position: relative; z-index: 2; }
 
 .hero__content {

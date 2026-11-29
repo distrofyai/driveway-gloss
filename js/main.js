@@ -138,6 +138,12 @@
     heroVideo.defaultMuted = true;
     heroVideo.muted = true;
 
+    // Video sources are selected on load. Re-evaluate after a rotation or resize.
+    const desktopSource = heroVideo.querySelector('source[media]');
+    if (desktopSource) {
+      window.matchMedia(desktopSource.media).addEventListener('change', () => heroVideo.load());
+    }
+
     const syncVideoState = () => {
       hero.classList.toggle('is-mobile-paused', heroVideo.paused);
     };
