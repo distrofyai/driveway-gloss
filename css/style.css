@@ -554,6 +554,9 @@ input, select, textarea {
 }
 
 .services-group__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 16px;
@@ -563,6 +566,12 @@ input, select, textarea {
   margin: 0 0 24px;
   padding-bottom: 16px;
   border-bottom: 1px solid var(--border);
+}
+.services-group__icon {
+  flex: none;
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
 }
 
 /* Side-by-side image + cards layout for each upgrades subsection */
@@ -1714,10 +1723,13 @@ input, select, textarea {
   flex-direction: column;
   transition: transform .35s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease);
 }
-.base-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent);
-  box-shadow: var(--shadow-lg);
+@media (hover: hover) and (pointer: fine) {
+  .base-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-lg);
+  }
+  .base-card:hover .base-card__media img { transform: scale(1.05); }
 }
 .base-card__media {
   aspect-ratio: 16 / 9;
@@ -1730,7 +1742,6 @@ input, select, textarea {
   object-fit: cover;
   transition: transform .6s var(--ease);
 }
-.base-card:hover .base-card__media img { transform: scale(1.05); }
 .base-card__body {
   padding: 18px 20px 20px;
   flex: 1;
@@ -1856,14 +1867,18 @@ input, select, textarea {
     will-change: transform;
   }
 
-  /* Keep homepage package cards at their natural height in the carousel. */
+  /* Keep every package the same size throughout the swipe. */
   .base-carousel .base-services {
-    align-items: flex-start;
+    align-items: stretch;
+  }
+  .base-carousel .base-services > .base-card {
+    flex: 0 0 min(68vw, 320px);
+    min-width: 0;
+    transform: none;
+    opacity: 0.7;
   }
 
-  /* Cards: side cards scaled down + dimmed; active card full-size */
-  .base-carousel .base-services > .base-card,
-#how-it-works .base-carousel--steps .steps > .step {
+  #how-it-works .base-carousel--steps .steps > .step {
     flex: 0 0 72vw;
     max-width: 320px;
     transform: scale(0.82);
@@ -1871,17 +1886,14 @@ input, select, textarea {
     transition: transform .5s cubic-bezier(.4,.0,.2,1), opacity .5s ease, box-shadow .4s ease;
     transform-origin: center center;
   }
-  .base-carousel .base-services > .base-card.is-active,
-#how-it-works .base-carousel--steps .steps > .step.is-active {
+  #how-it-works .base-carousel--steps .steps > .step.is-active {
     transform: scale(1);
+  }
+  .base-carousel .base-services > .base-card.is-active,
+  #how-it-works .base-carousel--steps .steps > .step.is-active {
     opacity: 1;
     z-index: 2;
     box-shadow: 0 18px 40px -18px rgba(0,0,0,0.32);
-  }
-
-  /* Packages cards: ever so slightly narrower than the shared 72vw default */
-  .base-carousel .base-services > .base-card {
-    flex-basis: 68vw;
   }
 
   /* Service tiers follow the finger with native scrolling. Symmetric gutters
@@ -2621,18 +2633,24 @@ input, select, textarea {
   }
   #upgrades .services-group__title {
     grid-column: 2;
+    gap: clamp(5px, 1.4vw, 10px);
     margin: 0;
     padding: 0 0 8px;
     align-self: end;
     border-bottom: 1px solid var(--border);
-    font-size: 24px;
+    font-size: clamp(16px, 4.3vw, 24px);
     letter-spacing: 0.06em;
     line-height: 1.05;
+  }
+  .services-group__icon {
+    width: clamp(32px, 9vw, 50px);
+    height: clamp(32px, 9vw, 50px);
   }
   #upgrades .services-group--image-right .services-group__title {
     grid-column: 1;
     grid-row: 1;
     text-align: right;
+    justify-content: flex-end;
   }
   #upgrades .services-group__row,
   #upgrades .services-group--image-right .services-group__row {
@@ -3333,9 +3351,6 @@ input, select, textarea {
     width: 100%;
     height: 84px;
     border-radius: 14px;
-  }
-  #upgrades .services-group__title {
-    font-size: 22px;
   }
   #recent-work .gallery {
     grid-auto-rows: 132px;
