@@ -53,7 +53,7 @@
 
   <link rel="preload" href="fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css?v=14" />
-  <link rel="stylesheet" href="css/reels.css?v=2" />
+  <link rel="stylesheet" href="css/reels.css?v=3" />
 
   <!-- Scroll-reveal elements start at opacity:0 and are switched on by main.js.
        With JavaScript off nothing would ever become visible, so show it all. -->
@@ -262,42 +262,61 @@
       </div>
     </section>
 
-    <section class="section section--tight section--alt reels" id="reels" aria-labelledby="reels-title">
-      <div class="container">
-        <header class="reels__header">
-          <div>
-            <h2 class="section__title" id="reels-title">In the driveway with Tyler.</h2>
-            <a class="reels__profile" href="https://www.instagram.com/drivewaygloss/" target="_blank" rel="noopener" aria-label="@drivewaygloss on Instagram">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-              @drivewaygloss
-            </a>
-          </div>
+    <section class="section section--tight reels" id="reels" aria-labelledby="reels-title">
+      <header class="container reels__header">
+        <h2 class="hero__title reels__title" id="reels-title">From the first rinse <span>to the final shine.</span></h2>
+        <div class="reels__controls">
+          <a class="reels__profile" href="https://www.instagram.com/drivewaygloss/" target="_blank" rel="noopener" aria-label="@drivewaygloss on Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            @drivewaygloss
+          </a>
           <button class="reels__toggle" type="button" hidden>Pause previews</button>
-        </header>
-        <ul class="reels__list" aria-label="Detailing videos">
-          <li>
-            <a class="reel-card" href="https://www.instagram.com/reel/Dfqn8RotCz6/" aria-label="Play BMW X5 full detail">
-              <video class="reel-card__preview" poster="videos/reels/bmw-x5.webp" data-preview="videos/reels/bmw-x5-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-              <span class="reel-card__duration" aria-hidden="true">0:26</span>
-              <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">BMW X5 full detail</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="reel-card" href="https://www.instagram.com/reel/DftLsTVtpZ7/" aria-label="Play Seat shampoo after a wine spill">
-              <video class="reel-card__preview" poster="videos/reels/seat-extraction.webp" data-preview="videos/reels/seat-extraction-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-              <span class="reel-card__duration" aria-hidden="true">1:03</span>
-              <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">Seat shampoo after a wine spill</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="reel-card" href="https://www.instagram.com/reel/DfygXlxNT2L/" aria-label="Play Work truck cleanup">
-              <video class="reel-card__preview" poster="videos/reels/work-truck.webp" data-preview="videos/reels/work-truck-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-              <span class="reel-card__duration" aria-hidden="true">0:30</span>
-              <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">Work truck cleanup</span></span>
-            </a>
-          </li>
-        </ul>
-      </div>
+        </div>
+      </header>
+      <ul class="reels__list" aria-label="Detailing videos">
+        <li>
+          <a class="reel-card" href="https://www.instagram.com/reel/DflUqncTiTf/" aria-label="Play SUV foam wash">
+            <video class="reel-card__preview" poster="videos/reels/suv-foam-wash.webp" data-preview="videos/reels/suv-foam-wash-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+            <span class="reel-card__duration" aria-hidden="true">0:11</span>
+            <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">SUV foam wash</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="reel-card" href="https://www.instagram.com/reel/DftLsTVtpZ7/" aria-label="Play Seat shampoo after a wine spill">
+            <video class="reel-card__preview" poster="videos/reels/seat-extraction.webp" data-preview="videos/reels/seat-extraction-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+            <span class="reel-card__duration" aria-hidden="true">1:03</span>
+            <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">Seat shampoo after a wine spill</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="reel-card" href="https://www.instagram.com/reel/Df0o7DLtehA/" aria-label="Play Mustang stripes and wheel shine">
+            <video class="reel-card__preview" poster="videos/reels/mustang-finish.webp" data-preview="videos/reels/mustang-finish-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+            <span class="reel-card__duration" aria-hidden="true">0:38</span>
+            <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">Mustang stripes and wheel shine</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="reel-card" href="https://www.instagram.com/reel/Dfqn8RotCz6/" aria-label="Play BMW X5 full detail">
+            <video class="reel-card__preview" poster="videos/reels/bmw-x5.webp" data-preview="videos/reels/bmw-x5-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+            <span class="reel-card__duration" aria-hidden="true">0:26</span>
+            <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">BMW X5 full detail</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="reel-card" href="https://www.instagram.com/reel/DfygXlxNT2L/" aria-label="Play Work truck cleanup">
+            <video class="reel-card__preview" poster="videos/reels/work-truck.webp" data-preview="videos/reels/work-truck-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+            <span class="reel-card__duration" aria-hidden="true">0:30</span>
+            <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">Work truck cleanup</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="reel-card" href="https://www.instagram.com/reel/DgQqx9IhgJO/" aria-label="Play A car detail as a gift">
+            <video class="reel-card__preview" poster="videos/reels/detail-gift.webp" data-preview="videos/reels/detail-gift-preview.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+            <span class="reel-card__duration" aria-hidden="true">0:12</span>
+            <span class="reel-card__caption"><span class="reel-card__play" aria-hidden="true"></span><span class="reel-card__title">A car detail as a gift</span></span>
+          </a>
+        </li>
+      </ul>
       <dialog class="reel-viewer" aria-labelledby="reel-viewer-title">
         <div class="reel-viewer__header">
           <h3 id="reel-viewer-title"></h3>
