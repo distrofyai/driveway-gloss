@@ -17,13 +17,6 @@
   text-shadow: none;
   margin: 0;
 }
-.reels__title span {
-  display: inline-block;
-  padding: 0 .17em .05em;
-  border-radius: .1em;
-  background: var(--accent-hi);
-  color: #fff;
-}
 .reels__controls {
   display: flex;
   align-items: center;

@@ -121,13 +121,24 @@ input, select, textarea {
 }
 
 .section__title {
-  font-family: var(--font-display);
-  font-weight: 600;
+  font-family: var(--font-hero);
+  font-weight: 400;
   font-size: clamp(28px, 4.4vw, 44px);
   line-height: 1.15;
   letter-spacing: -0.025em;
   color: var(--text);
   margin: 12px 0 16px;
+}
+
+.title-highlight {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0 .17em .05em;
+  border-radius: .1em;
+  background: var(--accent-hi);
+  color: #fff;
+  text-shadow: none;
+  text-wrap: balance;
 }
 
 .section__lede {
@@ -408,7 +419,6 @@ input, select, textarea {
   text-wrap: balance;
   text-shadow: 0 2px 24px rgba(0,0,0,0.25);
 }
-.hero .accent { color: #93c5fd; }
 
 .hero__lede {
   font-size: clamp(16px, 1.6vw, 19px);
@@ -1380,8 +1390,8 @@ input, select, textarea {
   max-width: 720px;
 }
 .cta-band__title {
-  font-family: var(--font-display);
-  font-weight: 700;
+  font-family: var(--font-hero);
+  font-weight: 400;
   font-size: clamp(24px, 3.4vw, 33px);
   line-height: 1.14;
   letter-spacing: -0.025em;
@@ -3618,7 +3628,6 @@ input, select, textarea {
   padding: 0 var(--pad);
 }
 .page-hero .eyebrow { color: #93c5fd; margin-bottom: 16px; }
-.page-hero__title .accent { color: #93c5fd; }
 .page-hero__title {
   font-family: var(--font-hero);
   font-weight: 400;

@@ -39,7 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="preload" href="fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/style.css?v=14" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
 
   <!-- Scroll-reveal elements start at opacity:0 and are switched on by main.js.
        With JavaScript off nothing would ever become visible, so show it all. -->
@@ -90,8 +90,7 @@
        other page centres them. The hero on this same page already used the
        global .eyebrow, so the dash appeared halfway down the page. */
     .sv-h2 {
-      font-family: var(--sv-fd); font-weight: 600; letter-spacing: -0.025em;
-      font-size: clamp(28px, 4.4vw, 44px); line-height: 1.15; margin: 12px 0 0; color: var(--sv-ink);
+      margin: 12px 0 0; color: var(--sv-ink);
     }
     .sv-sec-head { max-width: 720px; margin: 0 auto clamp(34px, 5vw, 52px); text-align: center; }
     .sv-sec-head p { margin: 14px 0 0; color: var(--sv-muted); font-size: clamp(15px,1.5vw,17px); line-height: 1.6; }
@@ -299,7 +298,7 @@
     .sv-final__in { position: relative; z-index: 1; text-align: center; max-width: 720px; margin: 0 auto; }
     .sv-final .sv-eyebrow { color: var(--sv-accent-2); justify-content: center; }
     .sv-final .sv-eyebrow::before { display: none; }
-    .sv-final h2 { font-family: var(--sv-fd); font-weight: 700; font-size: clamp(24px,3.4vw,33px); line-height: 1.14; letter-spacing: -0.025em; color: #fff; margin: 12px 0 0; text-wrap: balance; }
+    .sv-final .cta-band__title { margin: 12px 0 0; }
     .sv-final p { margin: 13px auto 26px; color: rgba(255,255,255,0.78); font-size: clamp(15px,1.55vw,17px); line-height: 1.6; max-width: 680px; text-wrap: balance; }
     .sv-final .sv-hero__cta { justify-content: center; }
     .sv-final .sv-btn--line { color: #fff; border-color: rgba(255,255,255,0.4); }
@@ -412,7 +411,7 @@
     <section class="page-hero" style="--page-hero-image: url('../images/detail-infiniti-q50.jpg'); --page-hero-shade-top: rgba(10,10,12,0.34); --page-hero-shade-bottom: rgba(10,10,12,0.58);">
       <div class="page-hero__inner">
         <span class="eyebrow">Services &amp; Pricing</span>
-        <h1 class="page-hero__title">Detailing, built <span class="accent">around your car.</span></h1>
+        <h1 class="page-hero__title">Detailing, built <span class="title-highlight">around your car.</span></h1>
         <p class="page-hero__lede">Pick a complete package, or build your own from an interior or exterior base, and add only what your car actually needs.</p>
         <div class="sv-hero__cta" style="margin-top: 28px;">
           <a class="sv-btn sv-btn--solid" href="contact.html">Get a Quote</a>
@@ -426,7 +425,7 @@
       <div class="sv-wrap">
         <div class="sv-sec-head reveal">
           <span class="sv-eyebrow">Full-detail Packages</span>
-          <h2 class="sv-h2">Three tiers. One standard.</h2>
+          <h2 class="section__title sv-h2">Three tiers. <span class="title-highlight">One standard.</span></h2>
           <p>Each package covers the interior and exterior, from a maintenance wash to a deep clean with clay bar treatment.</p>
         </div>
 
@@ -516,7 +515,7 @@
       <div class="sv-wrap">
         <div class="sv-sec-head reveal">
           <span class="sv-eyebrow">Build Your Own</span>
-          <h2 class="sv-h2">Only pay for what your car needs.</h2>
+          <h2 class="section__title sv-h2">Only pay for what <span class="title-highlight">your car needs.</span></h2>
           <p>Not every car needs the works. Start from a base detail, then add individual upgrades à la carte. A fully custom detail, priced to match.</p>
         </div>
 
@@ -679,7 +678,7 @@
     <section class="sv-final">
       <div class="sv-wrap sv-final__in reveal">
         <span class="sv-eyebrow">Free, No-obligation Quote</span>
-        <h2>Not sure which service you need?</h2>
+        <h2 class="cta-band__title">Not sure which <span class="title-highlight">service you need?</span></h2>
         <p>Tell Tyler about your car and he'll recommend the right package. No upsell, just an honest quote for interior, exterior, or the full works.</p>
         <div class="sv-hero__cta">
           <a class="sv-btn sv-btn--solid" href="tel:+17045913265">Call 704-591-3265</a>
@@ -747,6 +746,6 @@
     </a>
   </aside>
 
-  <script src="js/main.js?v=14" defer></script>
+  <script src="js/main.js?v=15" defer></script>
 </body>
 </html>
