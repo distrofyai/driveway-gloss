@@ -15,7 +15,6 @@
   let frameId = 0;
   let lastFrame = 0;
   let remainder = 0;
-  let hovered = false;
   let swiping = false;
   let touchTimer;
 
@@ -32,7 +31,7 @@
   }
 
   function syncDrift() {
-    const active = period && visible.size && !paused && !hovered && !swiping &&
+    const active = period && visible.size && !paused && !swiping &&
       !document.hidden && !dialog.open && !list.querySelector(':focus-visible');
     if (active && !frameId) frameId = requestAnimationFrame(advance);
     if (!active && frameId) {
@@ -71,11 +70,6 @@
     }
     measure();
     window.addEventListener('resize', measure);
-    list.addEventListener('pointerenter', event => {
-      hovered = event.pointerType === 'mouse';
-      syncDrift();
-    });
-    list.addEventListener('pointerleave', () => { hovered = false; syncDrift(); });
     list.addEventListener('focusin', syncDrift);
     list.addEventListener('focusout', () => requestAnimationFrame(syncDrift));
 

@@ -1,5 +1,6 @@
 .reels {
-  --reel-width: clamp(240px, 16vw, 264px);
+  --reel-width: clamp(280px, 19vw, 310px);
+  --reel-radius: calc(var(--reel-width) * .11);
   --reel-gap: 20px;
   --reel-blue: #93c5fd;
   background: linear-gradient(155deg, #152132, #0b1018 65%);
@@ -63,13 +64,13 @@
   isolation: isolate;
   overflow: hidden;
   border: 3px solid #242629;
-  border-radius: 26px;
+  border-radius: var(--reel-radius);
   aspect-ratio: 9 / 16;
   box-shadow: 0 3px 8px rgb(15 19 25 / 16%);
   background: var(--ink);
   color: #fff;
 }
-.reel-card:focus-visible { outline-offset: -5px; border-radius: 26px; }
+.reel-card:focus-visible { outline-offset: -5px; border-radius: var(--reel-radius); }
 .reel-card__preview {
   width: 100%;
   height: 100%;
@@ -153,6 +154,6 @@ html:has(.reel-viewer[open]) { overflow: hidden; }
   }
 }
 @media (max-width: 767px) {
-  .reels { --reel-width: 190px; --reel-gap: 12px; }
+  .reels { --reel-width: clamp(218px, 58vw, 228px); --reel-gap: 12px; }
   .reel-card__caption { padding: 44px 10px 13px; gap: 7px; font-size: 15px; }
 }
